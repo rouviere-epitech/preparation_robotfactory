@@ -5,10 +5,10 @@
 ## Create a makefile
 ##
 
-NAME = test
+NAME = yolotron-asm
 
 CC	=	epiclang
-CFLAGS = -W -Wall -Wextra -Werror -Iinclude
+CFLAGS = -W -Wall -Wextra -Iinclude
 
 SRC = $(shell find -name '*.c')
 
